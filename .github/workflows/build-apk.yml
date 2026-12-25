@@ -17,7 +17,8 @@ jobs:
         run: |
           mkdir -p app/src/main/java/ir/batteryban/app
           mkdir -p app/src/main/res/values
-          [ -f "build.gradle (1).kts" ] && mv "build.gradle (1).kts" app/build.gradle.kts
+          [ -f "build.gradle.kts" ] && mv build.gradle.kts app/build.gradle.kts
+          [ -f "build.gradle (1).kts" ] && mv "build.gradle (1).kts" build.gradle.kts
           [ -f "AndroidManifest.xml" ] && mv AndroidManifest.xml app/src/main/AndroidManifest.xml
           [ -f "MainActivity.kt" ] && mv MainActivity.kt app/src/main/java/ir/batteryban/app/MainActivity.kt
           [ -f "strings.xml" ] && mv strings.xml app/src/main/res/values/strings.xml
